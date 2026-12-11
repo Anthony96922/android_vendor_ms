@@ -1,5 +1,5 @@
 <!--
-     Copyright (C) 2018 The Android Open Source Project
+     Copyright (C) 2026 Michaelsoft Corporation
 
      Licensed under the Apache License, Version 2.0 (the "License");
      you may not use this file except in compliance with the License.
@@ -14,6 +14,7 @@
      limitations under the License.
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+        android:name="vector"
         android:width="24dp"
         android:height="16dp"
         android:viewportWidth="24.0"
@@ -21,5 +22,5 @@
     <path
         android:name="path"
         android:fillColor="#FF000000"
-        android:pathData="M 5.609 11.245 L 9.189 11.245 L 9.189 12.7 L 3.75 12.7 L 3.75 3.1 L 5.609 3.1 Z M 14.265 4.555 L 12.01 4.555 L 12.01 12.7 L 10.145 12.7 L 10.145 4.555 L 7.95 4.555 L 7.95 3.1 L 14.265 3.1 Z M 19.966 8.457 L 17.032 8.457 L 17.032 11.245 L 20.546 11.245 L 20.546 12.7 L 15.174 12.7 L 15.174 3.1 L 20.533 3.1 L 20.533 4.555 L 17.033 4.555 L 17.033 7.007 L 19.967 7.007 Z"/>
+        android:pathData="M 5.061 3.242 L 5.061 13.195 L 2.724 13.195 L 2.724 3.242 Z M 8.425 11.35 L 8.425 13.196 L 4.241 13.196 L 4.241 11.35 Z M 14.782 3.242 L 14.782 5.095 L 7.68 5.095 L 7.68 3.242 Z M 12.369 3.242 L 12.369 13.195 L 10.024 13.195 L 10.024 3.242 Z M 18.132 3.242 L 18.132 13.195 L 15.794 13.195 L 15.794 3.242 Z M 21.693 3.242 L 21.693 5.095 L 17.318 5.095 L 17.318 3.242 Z M 21.105 7.193 L 21.105 8.977 L 17.318 8.977 L 17.318 7.193 Z M 21.673 11.35 L 21.673 13.195 L 17.318 13.195 L 17.318 11.35 Z"/>
 </vector>
