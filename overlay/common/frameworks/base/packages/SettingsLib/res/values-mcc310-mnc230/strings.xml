@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     Copyright (C) 2024 The Android Open Source Project
+     Copyright (C) 2026 Michaelsoft Corporation
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <string name="data_connection_5ge_html" translatable="false">4G+</string>
     <string name="data_connection_5g_plus" translatable="false">5G+</string>
 </resources>
