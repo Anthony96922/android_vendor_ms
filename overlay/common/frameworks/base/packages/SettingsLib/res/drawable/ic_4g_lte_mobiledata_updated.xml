@@ -1,0 +1,26 @@
+<!--
+     Copyright (C) 2026 Michaelsoft Corporation
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+        android:name="vector"
+        android:width="24dp"
+        android:height="16dp"
+        android:viewportWidth="24.0"
+        android:viewportHeight="16.0">
+    <path
+        android:name="path"
+        android:fillColor="#FF000000"
+        android:pathData="M 6.993 8.937 L 6.993 10.46 L 1.801 10.46 L 1.684 9.253 L 4.461 3.739 L 5.967 3.739 L 4.391 6.511 L 3.495 8.937 Z M 6.372 3.739 L 6.372 12.271 L 4.444 12.271 L 4.444 3.739 Z M 13.43 7.712 L 13.43 11.274 C 13.248 11.443 13.052 11.595 12.844 11.731 C 12.543 11.928 12.217 12.083 11.874 12.191 C 11.43 12.331 10.966 12.397 10.5 12.388 C 10.051 12.394 9.604 12.319 9.182 12.165 C 8.8 12.022 8.457 11.79 8.183 11.488 C 7.891 11.157 7.675 10.768 7.547 10.346 C 7.389 9.817 7.313 9.266 7.324 8.714 L 7.324 7.302 C 7.314 6.748 7.39 6.197 7.55 5.667 C 7.677 5.243 7.894 4.852 8.186 4.519 C 8.454 4.222 8.787 3.99 9.158 3.842 C 9.556 3.687 9.98 3.611 10.406 3.616 C 10.988 3.594 11.566 3.713 12.091 3.962 C 12.517 4.179 12.863 4.527 13.078 4.955 C 13.31 5.445 13.429 5.981 13.424 6.522 L 11.502 6.522 C 11.497 6.257 11.45 5.994 11.361 5.743 C 11.301 5.57 11.183 5.422 11.027 5.324 C 10.858 5.234 10.668 5.191 10.477 5.198 C 10.311 5.195 10.148 5.231 9.999 5.304 C 9.851 5.383 9.729 5.505 9.648 5.652 C 9.538 5.854 9.465 6.073 9.431 6.3 C 9.377 6.627 9.353 6.958 9.357 7.29 L 9.357 8.714 C 9.353 9.043 9.376 9.373 9.427 9.698 C 9.459 9.925 9.533 10.143 9.644 10.343 C 9.736 10.498 9.873 10.62 10.037 10.694 C 10.23 10.774 10.437 10.812 10.646 10.806 C 10.772 10.809 10.897 10.79 11.015 10.747 C 11.103 10.714 11.186 10.668 11.261 10.612 C 11.312 10.571 11.367 10.536 11.425 10.507 L 11.425 9.124 L 10.405 9.124 L 10.405 7.712 Z M 16.064 8.005 L 16.064 12.271 L 15.062 12.271 L 15.062 8.005 Z M 17.505 11.48 L 17.505 12.271 L 15.712 12.271 L 15.712 11.48 Z M 19.93 8.005 L 19.93 8.799 L 16.886 8.799 L 16.886 8.005 Z M 18.896 8.005 L 18.896 12.271 L 17.891 12.271 L 17.891 8.005 Z M 21.065 8.005 L 21.065 12.271 L 20.064 12.271 L 20.064 8.005 Z M 22.592 8.005 L 22.592 8.799 L 20.717 8.799 L 20.717 8.005 Z M 22.34 9.698 L 22.34 10.463 L 20.717 10.463 L 20.717 9.698 Z M 22.583 11.48 L 22.583 12.271 L 20.717 12.271 L 20.717 11.48 Z"/>
+</vector>

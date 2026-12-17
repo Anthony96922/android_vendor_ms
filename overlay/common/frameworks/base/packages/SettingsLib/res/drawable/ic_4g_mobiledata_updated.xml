@@ -1,0 +1,26 @@
+<!--
+     Copyright (C) 2026 Michaelsoft Corporation
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+        android:name="vector"
+        android:width="24dp"
+        android:height="16dp"
+        android:viewportWidth="24.0"
+        android:viewportHeight="16.0">
+    <path
+        android:name="path"
+        android:fillColor="#FF000000"
+        android:pathData="M 10.927 9.306 L 10.927 11.083 L 4.87 11.083 L 4.733 9.675 L 7.973 3.242 L 9.73 3.242 L 7.892 6.476 L 6.846 9.306 Z M 10.202 3.242 L 10.202 13.195 L 7.953 13.195 L 7.953 3.242 Z M 19.137 7.877 L 19.137 12.033 C 18.924 12.229 18.695 12.408 18.453 12.566 C 18.102 12.796 17.721 12.976 17.321 13.102 C 16.803 13.266 16.262 13.343 15.719 13.332 C 15.195 13.34 14.673 13.252 14.181 13.072 C 13.735 12.906 13.335 12.635 13.015 12.283 C 12.675 11.896 12.422 11.442 12.273 10.95 C 12.088 10.332 12.001 9.69 12.013 9.046 L 12.013 7.398 C 12.002 6.753 12.09 6.109 12.277 5.491 C 12.425 4.997 12.678 4.54 13.018 4.151 C 13.331 3.804 13.719 3.534 14.153 3.361 C 14.617 3.181 15.111 3.092 15.609 3.098 C 16.287 3.072 16.961 3.211 17.574 3.501 C 18.072 3.755 18.476 4.161 18.726 4.66 C 18.997 5.232 19.135 5.857 19.13 6.489 L 16.888 6.489 C 16.883 6.179 16.827 5.872 16.724 5.58 C 16.652 5.378 16.515 5.206 16.334 5.091 C 16.136 4.986 15.914 4.936 15.691 4.944 C 15.498 4.941 15.307 4.983 15.133 5.067 C 14.961 5.161 14.818 5.302 14.723 5.474 C 14.596 5.709 14.511 5.965 14.47 6.229 C 14.409 6.611 14.38 6.998 14.386 7.385 L 14.386 9.046 C 14.381 9.43 14.408 9.814 14.468 10.194 C 14.505 10.458 14.591 10.713 14.72 10.946 C 14.827 11.127 14.987 11.27 15.178 11.356 C 15.404 11.449 15.646 11.493 15.889 11.486 C 16.036 11.49 16.182 11.467 16.32 11.418 C 16.422 11.378 16.519 11.325 16.607 11.261 C 16.666 11.213 16.73 11.171 16.799 11.138 L 16.799 9.524 L 15.609 9.524 L 15.609 7.877 Z"/>
+</vector>

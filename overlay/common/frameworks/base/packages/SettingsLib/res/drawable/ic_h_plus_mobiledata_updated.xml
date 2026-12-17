@@ -1,0 +1,26 @@
+<!--
+     Copyright (C) 2026 Michaelsoft Corporation
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+        android:name="vector"
+        android:width="24dp"
+        android:height="16dp"
+        android:viewportWidth="24.0"
+        android:viewportHeight="16.0">
+    <path
+        android:name="path"
+        android:fillColor="#FF000000"
+        android:pathData="M 6.5 3.242 L 6.5 13.195 L 4.101 13.195 L 4.101 3.242 Z M 10.807 7.193 L 10.807 9.039 L 5.701 9.039 L 5.701 7.193 Z M 12.42 3.242 L 12.42 13.195 L 10.028 13.195 L 10.028 3.242 Z M 20.31 7.549 L 20.31 9.524 L 13.486 9.524 L 13.486 7.549 Z M 17.985 4.951 L 17.985 12.197 L 15.831 12.197 L 15.831 4.951 Z"/>
+</vector>
